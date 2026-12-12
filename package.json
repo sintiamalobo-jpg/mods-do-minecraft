@@ -1,1 +1,19 @@
-{"dependencies":{"express":"^4.19.2","nodemailer":"^6.9.14","pg":"^8.12.0"},"description":"Site de mods do Minecraft (Modrinth + Comunidade) para publicar no Railway","engines":{"node":">=20"},"main":"server.js","name":"mods-site-railway","scripts":{"check":"node --check server.js","start":"node server.js"},"type":"commonjs","version":"1.0.0"}
+{
+  "dependencies": {
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.14",
+    "pg": "^8.12.0"
+  },
+  "description": "Site de mods do Minecraft (Modrinth + Comunidade) para publicar no Railway",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "server.js",
+  "name": "mods-site-railway",
+  "scripts": {
+    "check": "node --check server.js",
+    "start": "node server.js"
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}
